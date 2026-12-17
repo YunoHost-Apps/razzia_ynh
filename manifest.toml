@@ -7,7 +7,7 @@ name = "Razzia"
 description.en = "Quiz platform for smaller events"
 description.fr = "Plateforme de quiz pour les petits événements"
 
-version = "4.1.2~ynh2"
+version = "4.1.3~ynh1"
 
 maintainers = ["Thovi98"]
 
@@ -45,8 +45,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/Ralex91/Razzia/archive/refs/tags/4.1.2.tar.gz"
-    sha256 = "dec1738051fba1e3ba5cf4fb8dec9c5d1d8e3a14818616419cf189170f881428"
+    url = "https://github.com/Ralex91/Razzia/archive/refs/tags/4.1.3.tar.gz"
+    sha256 = "574eb08cdcdd7110dc481fe8f6be529718c7030bbe84e186ee228f1c7b55296b"
 
     autoupdate.strategy = "latest_github_tag"
 
